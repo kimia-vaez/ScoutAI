@@ -33,6 +33,19 @@ Performance statistics are simulated for demonstration purposes.
 pip install -r requirements.txt
 streamlit run app.py
 ```
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Player Analysis
+![Player Analysis](screenshots/player-analysis.png)
+
+### Player Comparison
+![Player Comparison](screenshots/player-comparison.png)
+
+### Player Database
+![Player Database](screenshots/player-database.png)
 
 ## Author
 
