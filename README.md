@@ -29,24 +29,36 @@ Performance statistics are simulated for demonstration purposes.
 
 ## Installation
 
+## Installation
+
+1. Install the required dependencies:
+
 ```bash
 pip install -r requirements.txt
+```
+
+2. Create a `.env` file based on `.env.example`
+   and add your API key from football-data.org.
+
+3. Create a folder named `data` in the project directory.
+
+4. Collect player data:
+
+```bash
+python scout.py
+```
+
+5. Generate simulated performance statistics:
+
+```bash
+python generate-stats.py
+```
+
+6. Launch the application:
+
+```bash
 streamlit run app.py
 ```
-## Application Screenshots
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Player Analysis
-![Player Analysis](screenshots/player-analysis.png)
-
-### Player Comparison
-![Player Comparison](screenshots/player-comparison.png)
-
-### Player Database
-![Player Database](screenshots/player-database.png)
-
 ## Author
 
 Kimia Vaez
