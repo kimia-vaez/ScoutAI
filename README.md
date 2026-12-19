@@ -29,8 +29,6 @@ Performance statistics are simulated for demonstration purposes.
 
 ## Installation
 
-## Installation
-
 1. Install the required dependencies:
 
 ```bash
