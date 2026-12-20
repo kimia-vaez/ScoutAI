@@ -2,6 +2,12 @@
 
 ScoutAI is an interactive football scouting application developed with Python and Streamlit. It helps users discover, analyze and compare football players.
 
+## 🚀 Live Demo
+
+[Try ScoutAI Live](https://scoutai-kimia.streamlit.app)
+
+The live demo uses 12 fictional players and simulated performance statistics.
+
 ## Features
 
 - Database of approximately 2,600 players from Europe's top five leagues
