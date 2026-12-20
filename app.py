@@ -100,7 +100,7 @@ def radar_chart(player_row):
 # Header
 st.title("⚽ ScoutAI")
 st.caption("Find the next star player using AI-powered similarity matching")
-
+st.info("Demo mode uses fictional players. All performance statistics are simulated.")
 # ============================================================
 # SIDEBAR - ALL FILTERS TOGETHER
 # ============================================================

@@ -1,0 +1,13 @@
+name,position,nationality,date_of_birth,team,league,goals,assists,pace,shooting,passing,dribbling,defending,physical
+Alex Demo,Offence,Germany,2001-05-12,Demo FC,Bundesliga,18,8,89,85,74,87,25,76
+Lucas Demo,Offence,France,2000-03-15,Demo Paris,Ligue 1,21,6,92,88,71,85,22,78
+Marco Demo,Offence,Italy,1999-07-20,Demo Roma,Serie A,15,10,84,82,77,83,30,73
+Daniel Demo,Midfield,Germany,2002-04-10,Demo FC,Bundesliga,8,12,78,72,89,85,65,74
+David Demo,Midfield,Spain,2000-08-21,Demo Madrid,La Liga,7,14,80,70,92,88,60,72
+James Demo,Midfield,England,2001-02-11,Demo London,Premier League,9,11,82,75,86,84,62,77
+Leon Demo,Defence,Germany,1999-09-18,Demo FC,Bundesliga,3,4,75,42,76,61,91,88
+Thomas Demo,Defence,France,2000-06-22,Demo Paris,Ligue 1,2,3,79,38,73,58,87,85
+Matteo Demo,Defence,Italy,1998-11-14,Demo Roma,Serie A,4,2,72,45,75,55,93,90
+Noah Demo,Goalkeeper,Germany,2001-01-19,Demo FC,Bundesliga,0,1,55,20,65,35,48,80
+Oliver Demo,Goalkeeper,England,1999-12-05,Demo London,Premier League,0,0,58,18,62,30,45,82
+Hugo Demo,Goalkeeper,Spain,2000-10-17,Demo Madrid,La Liga,0,1,60,22,68,38,50,78

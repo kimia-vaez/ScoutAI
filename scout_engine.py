@@ -1,14 +1,26 @@
 import pandas as pd
 from sklearn.preprocessing import MinMaxScaler
 from sklearn.metrics.pairwise import cosine_similarity
-
+from pathlib import Path
 # Columns used to measure similarity between players
 STAT_COLUMNS = ["goals", "assists", "pace", "shooting", "passing", "dribbling", "defending", "physical"]
 
 def load_players():
-    """Load the player dataset with stats"""
-    df = pd.read_csv("data/players_with_stats.csv")
-    df = df.dropna(subset=["position", "name"])  # remove rows with missing position or name
+    """Load original data or fallback to demo data."""
+
+    data_dir = Path(__file__).resolve().parent / "data"
+
+    original_path = data_dir / "players_with_stats.csv"
+    demo_path = data_dir / "demo_players.csv"
+
+    if original_path.exists():
+        df = pd.read_csv(original_path)
+    else:
+        df = pd.read_csv(demo_path)
+
+    df = df.dropna(subset=["position", "name"])
+    df = df.reset_index(drop=True)
+
     return df
 
 def build_similarity_matrix(df):
